@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Prestige BMW</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(to right, #000, #333);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .logo-circle {
+            width: 50px;
+            height: 50px;
+            border: 3px solid #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: rotate 4s infinite linear;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Navigation Styles */
+        nav {
+            background-color: #fff;
+            padding: 1rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #0066b1;
+        }
+
+        /* Main Content Styles */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .hero {
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .service-card img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 1rem;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .cta {
+            text-align: center;
+            background: #0066b1;
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .cta a {
+            text-decoration: none;
+            color: #fff;
+            background: #333;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            margin-top: 1rem;
+            display: inline-block;
+        }
+
+        .cta a:hover {
+            background: #555;
+        }
+
+        /* Footer Styles */
+        footer {
+            background: #333;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-circle">BMW</div>
+            Prestige BMW
+        </a>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="new-vehicles.html">New Vehicles</a></li>
+            <li><a href="used-vehicles.html">Used Vehicles</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="parts.html">Parts</a></li>
+            <li><a href="finance.html">Finance</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h1 style="color: #0066b1; font-size: 2.5rem;">BMW Services</h1>
+            <p style="font-style: italic;">Keeping your BMW in perfect condition.</p>
+            <img src="img/services-banner.jpeg" alt="BMW Services Banner" />
+        </section>
+
+        <section class="services-grid">
+            <div class="service-card">
+                <img src="img/service-maintenance.png" alt="Maintenance" />
+                <h3>Maintenance</h3>
+                <p>Factory-scheduled maintenance to keep your BMW running like new.</p>
+            </div>
+            <div class="service-card">
+                <img src="img/service-repair.png" alt="Repairs" />
+                <h3>Repairs</h3>
+                <p>Certified technicians to handle all types of repairs with genuine BMW parts.</p>
+            </div>
+            <div class="service-card">
+                <img src="img/service-diagnostics.png" alt="Diagnostics" />
+                <h3>Diagnostics</h3>
+                <p>State-of-the-art diagnostics to identify and resolve any issue promptly.</p>
+            </div>
+            <div class="service-card">
+                <img src="img/service-detailing.png" alt="Detailing" />
+                <h3>Detailing</h3>
+                <p>Professional cleaning and detailing services to keep your car looking its best.</p>
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>Book Your Service Appointment</h2>
+            <p>Schedule your next service online or contact us for more details.</p>
+            <a href="contact.html">Schedule Now</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2024 Prestige BMW. All rights reserved.</p>
+        <p>123 Luxury Drive, Beverly Hills, CA 90210</p>
+        <p>Tel: (555) 123-4567</p>
+    </footer>
+</body>
+</html>

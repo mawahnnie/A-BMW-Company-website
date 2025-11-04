@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Vehicles - Prestige BMW</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(to right, #000, #333);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .logo-circle {
+            width: 50px;
+            height: 50px;
+            border: 3px solid #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: rotate 4s infinite linear;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Navigation Styles */
+        nav {
+            background-color: #fff;
+            padding: 1rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #0066b1;
+        }
+
+        /* Main Content Styles */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .hero {
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .featured-models {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .model-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .model-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        .model-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .cta {
+            text-align: center;
+            background: #0066b1;
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .cta a {
+            text-decoration: none;
+            color: #fff;
+            background: #333;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            margin-top: 1rem;
+            display: inline-block;
+        }
+
+        .cta a:hover {
+            background: #555;
+        }
+
+        /* Footer Styles */
+        footer {
+            background: #333;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-circle">BMW</div>
+            Prestige BMW
+        </a>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="new-vehicles.html">New Vehicles</a></li>
+            <li><a href="used-vehicles.html">Used Vehicles</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="parts.html">Parts</a></li>
+            <li><a href="finance.html">Finance</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h1 style="color: #0066b1; font-size: 2.5rem;">Discover Our New BMW Lineup</h1>
+            <p style="font-style: italic;">Explore cutting-edge technology and luxury redefined.</p>
+            <img src="img/new-vehicles-banner.jpeg" alt="BMW New Vehicles Banner" />
+        </section>
+
+        <section class="featured-models">
+            <div class="model-card">
+                <img src="img/bmw-m3.jpeg" alt="BMW M3" />
+                <h3>BMW M3</h3>
+                <p>Starting from $70,895</p>
+            </div>
+            <div class="model-card">
+                <img src="img/bmw-x6.jpeg" alt="BMW X6" />
+                <h3>BMW X6</h3>
+                <p>Starting from $67,350</p>
+            </div>
+            <div class="model-card">
+                <img src="img/bmw-i7.jpeg" alt="BMW i7" />
+                <h3>BMW i7</h3>
+                <p>Starting from $119,300</p>
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>Ready for a Test Drive?</h2>
+            <p>Schedule your test drive and experience the thrill of a new BMW today!</p>
+            <a href="contact.html">Schedule Now</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2024 Prestige BMW. All rights reserved.</p>
+        <p>123 Luxury Drive, Beverly Hills, CA 90210</p>
+        <p>Tel: (555) 123-4567</p>
+    </footer>
+</body>
+</html>

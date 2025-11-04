@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Prestige BMW</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(to right, #000, #333);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .logo-circle {
+            width: 50px;
+            height: 50px;
+            border: 3px solid #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: rotate 4s infinite linear;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Navigation Styles */
+        nav {
+            background-color: #fff;
+            padding: 1rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #0066b1;
+        }
+
+        /* Main Content Styles */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .hero {
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .about-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        .about-section img {
+            float: left;
+            margin-right: 2rem;
+            border-radius: 8px;
+            max-width: 50%;
+            height: auto;
+        }
+
+        .about-section::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .team-member {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+        }
+
+        .cta {
+            text-align: center;
+            background: #0066b1;
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .cta a {
+            text-decoration: none;
+            color: #fff;
+            background: #333;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            margin-top: 1rem;
+            display: inline-block;
+        }
+
+        .cta a:hover {
+            background: #555;
+        }
+
+        /* Footer Styles */
+        footer {
+            background: #333;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-circle">BMW</div>
+            Prestige BMW
+        </a>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="new-vehicles.html">New Vehicles</a></li>
+            <li><a href="used-vehicles.html">Used Vehicles</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="parts.html">Parts</a></li>
+            <li><a href="finance.html">Finance</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h1 style="color: #0066b1; font-size: 2.5rem;">About Prestige BMW</h1>
+            <p style="font-style: italic;">Where luxury meets performance.</p>
+            <img src="img/about-banner.jpeg" alt="About Prestige BMW Banner" />
+        </section>
+
+        <section class="about-section">
+            <img src="img/showroom.jpeg" alt="BMW Showroom" />
+            <h2>Our Story</h2>
+            <p>
+                Prestige BMW has been serving the Beverly Hills area for over 25 years, offering the ultimate driving machines 
+                to our valued customers. Our commitment to luxury, performance, and unparalleled service sets us apart in the automotive industry.
+            </p>
+            <p>
+                From our state-of-the-art showroom to our factory-trained technicians, we are dedicated to providing a premium 
+                experience at every step of your BMW ownership journey.
+            </p>
+        </section>
+
+        <section class="team-grid">
+            <div class="team-member">
+                <img src="img/ceo.jpeg" alt="CEO John Doe" />
+                <h3>John Doe</h3>
+                <p>Chief Executive Officer</p>
+            </div>
+            <div class="team-member">
+                <img src="img/sales-manager.jpeg" alt="Sales Manager Jane Smith" />
+                <h3>Jane Smith</h3>
+                <p>Sales Manager</p>
+            </div>
+            <div class="team-member">
+                <img src="img/service-head.jpeg" alt="Service Head Mike Johnson" />
+                <h3>Mike Johnson</h3>
+                <p>Service Department Head</p>
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>Visit Us Today</h2>
+            <p>Discover the Prestige BMW difference at our Beverly Hills showroom.</p>
+            <a href="contact.html">Contact Us</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2024 Prestige BMW. All rights reserved.</p>
+        <p>123 Luxury Drive, Beverly Hills, CA 90210</p>
+        <p>Tel: (555) 123-4567</p>
+    </footer>
+</body>
+</html>
